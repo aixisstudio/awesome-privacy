@@ -160,20 +160,10 @@ An alias service gives you a different address for each website, forwarded to yo
 
 ### Online Phone Providers
 
-Many sites demand a phone number for verification, which ties your account to your real identity. These paid services give you a number to receive (and sometimes send) SMS without handing over your own.
-
-#### No email verification, accepting monero
+Many sites ask for a phone number, which ties your account to your identity. These paid services give you a number to receive SMS so you don't have to share your own. Numbers can be recycled and the provider sees every message, so don't use them for two-factor codes or account recovery.
 
 - **[Crypton](https://crypton.sh/)** - Rents real SIM cards hosted in the cloud, with incoming SMS encrypted under a key you choose.
 - **[MoneroSMS](https://monerosms.com/)** - Virtual numbers for sending and receiving SMS, paid in Monero, with a web app, a CLI and Tor support.
-
-#### Email verification required, accepting monero
-
-- **[Onlinesim](https://onlinesim.io/)** - Temporary virtual numbers for receiving verification codes. `⚠️ website trackers`
-
-#### Email verification required, accepting crypto
-
-- **[SmsPVA](https://smspva.com/)** - Temporary virtual numbers in many countries for receiving verification codes. `⚠️ website trackers`
 
 ---
 
@@ -500,7 +490,6 @@ Your browser sees everything you do online, and the big ones are built by ad and
 #### Android / iOS
 
 - **[Brave](https://brave.com/)** - Chromium-based browser that blocks ads and trackers out of the box. `⚠️ telemetry opt-out` <sub>MPL-2.0</sub>
-- **[Cromite](https://github.com/uazo/cromite)** - Chromium fork, successor to Bromite, with built-in ad blocking and anti-fingerprinting measures. <sub>Android · Linux · Windows · GPL-3.0</sub>
 - **[Firefox](https://www.firefox.com/en-US/mobile/)** - Mozilla's browser, with its own engine on Android and Enhanced Tracking Protection on by default. `⚠️ website trackers` `⚠️ telemetry opt-out`
   - **[IronFox](https://gitlab.com/ironfox-oss/IronFox)** - Hardened Firefox for Android with proprietary blobs removed, a fork of the discontinued Mull. <sub>Android</sub>
 - **[Privacy Browser](https://www.stoutner.com/privacy-browser-android/)** - Browser that keeps JavaScript, cookies and other tracking features off until you allow them per site. <sub>Android</sub>
@@ -746,8 +735,6 @@ Tools for checking what your devices and apps leak, and for cutting off what you
 - **[Metadata Cleaner](https://gitlab.com/rmnvgr/metadata-cleaner)** - Simple desktop app to view and remove file metadata, built on MAT2. <sub>Linux</sub>
 - **[Mobile Verification Toolkit](https://github.com/mvt-project/mvt)** - Amnesty International's tool for checking Android and iOS devices for traces of spyware such as Pegasus. `⚠️ source-available` <sub>CLI</sub>
 - **[OpenSnitch](https://github.com/evilsocket/opensnitch)** - Application firewall that asks before any program connects to the internet. <sub>Linux · GPL-3.0</sub>
-- **[Wiretap](https://github.com/aixisstudio/Wiretap)** - Application firewall and network monitor that correlates outbound flows with your presence, so data leaving while you are away raises a critical alert.
-- **[Wiretap](https://github.com/aixisstudio/Wiretap)** - Application firewall and network monitor that correlates outbound flows with your presence, so data leaving while you are away raises a critical alert. <sub>macOS · Windows · Linux · AGPL-3.0</sub>
 
 #### Android
 
@@ -833,6 +820,7 @@ Upload-and-share services keep a readable copy of your files on their servers an
 
 A download manager sees every file you fetch and every site you fetch it from. These resume and speed up downloads without ads or bundled extras, and their code is open to inspect.
 
+- **[AB Download Manager](https://abdownloadmanager.com/)** - Download manager with queues, scheduling and a browser extension that hands downloads to the app. <sub>Desktop · Android · Apache-2.0</sub>
 - **[axel](https://github.com/axel-download-accelerator/axel)** - Lightweight download accelerator for HTTP, HTTPS, FTP and FTPS. <sub>CLI · GPL-2.0</sub>
 - **[Motrix](https://motrix.app)** - Full-featured download manager for HTTP, FTP, BitTorrent and magnet links. <sub>Desktop</sub>
 - **[Persepolis Download Manager](https://persepolisdm.github.io)** - Graphical front end for aria2 with download scheduling and video grabbing. <sub>Desktop · GPL-3.0</sub>
@@ -1643,6 +1631,7 @@ Cloud AI services see everything you type, tie it to your account and payment de
 
 ##### Apps and services
 
+- **[Amical](https://amical.ai/)** - Desktop dictation app that transcribes offline with open Whisper or Parakeet models and no account, with an optional paid cloud service. `⚠️ closed server` <sub>macOS · Windows · MIT</sub>
 - **[FUTO Voice Input](https://voiceinput.futo.org/)** - Voice input for Android that works with other keyboards and runs entirely on the device. `⚠️ source-available` <sub>Android</sub>
 - **[Minutes](https://useminutes.app/)** - Records and transcribes meetings and voice memos on your device, with search over the history for local AI tools.
 - **[OpenWhispr](https://openwhispr.com/)** - Desktop dictation app that can transcribe fully offline with local models, with cloud processing as an option. `⚠️ website trackers` <sub>Linux · macOS · Windows · MIT</sub>
