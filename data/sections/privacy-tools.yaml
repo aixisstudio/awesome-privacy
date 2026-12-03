@@ -50,6 +50,16 @@ subsections:
             - linux
           license: GPL-3.0
           added: 2026-09-30
+        - name: Wiretap
+          url: https://github.com/aixisstudio/Wiretap
+          repo: https://github.com/aixisstudio/Wiretap
+          description: Application firewall and network monitor that correlates outbound flows with your presence, so data leaving while you are away raises a critical alert.
+          platforms:
+            - macos
+            - windows
+            - linux
+          license: AGPL-3.0
+          added: 2026-12-03
   - title: Android
     recommend:
       entries:
